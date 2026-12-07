@@ -1,0 +1,57 @@
+{
+  "aku": {
+    "id": "Aku",
+    "en": "I",
+    "vhl": "Ijk"
+  },
+  "kamu": {
+    "id": "Kamu",
+    "en": "You",
+    "vhl": "Ĵu"
+  },
+  "dia laki-laki": {
+    "id": "Dia laki-laki",
+    "en": "He",
+    "vhl": "Hae"
+  },
+  "dia perempuan": {
+    "id": "Dia perempuan",
+    "en": "She",
+    "vhl": "Sae"
+  },
+  "makan": {
+    "id": "Makan",
+    "en": "Eat",
+    "vhl": "Etën"
+  },
+  "minum": {
+    "id": "Minum",
+    "en": "Drink",
+    "vhl": "Drëunk"
+  },
+  "rumah": {
+    "id": "Rumah",
+    "en": "House",
+    "vhl": "Heus"
+  },
+  "air": {
+    "id": "Air",
+    "en": "Water",
+    "vhl": "Wacër"
+  },
+  "merah": {
+    "id": "Merah",
+    "en": "Red",
+    "vhl": "Rut"
+  },
+  "besar": {
+    "id": "Besar",
+    "en": "Big",
+    "vhl": "Grod"
+  },
+  "kecil": {
+    "id": "Kecil",
+    "en": "Small",
+    "vhl": "Klejn"
+  }
+}

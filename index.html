@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Translator Vihlseydia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Language Translator</h1>
+        <p>Translator Bahasa Vihlseydia</p>
+
+        <h3>Bahasa Asal</h3>
+        <select id="sourceLang">
+            <option value="id">Indonesia</option>
+            <option value="en">English</option>
+            <option value="vhl">Vihlseydia</option>
+        </select>
+
+        <h3>Bahasa Tujuan</h3>
+        <select id="targetLang">
+            <option value="vhl">Vihlseydia</option>
+            <option value="id">Indonesia</option>
+            <option value="en">English</option>
+        </select>
+
+        <h3>Masukkan Teks</h3>
+        <textarea id="inputText"
+            placeholder="Masukkan kalimat atau kata..."></textarea>
+
+        <button onclick="translateText()">TRANSLATE</button>
+
+        <h3>HASIL TERJEMAHAN</h3>
+        <div class="result" id="outputText">
+            Hasil akan muncul di sini...
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
